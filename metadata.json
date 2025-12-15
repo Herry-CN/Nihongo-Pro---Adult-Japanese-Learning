@@ -1,0 +1,7 @@
+{
+  "name": "Nihongo Pro - Adult Japanese Learning成人日语学习平台",
+  "description": "A comprehensive, professional-grade Japanese learning platform for adults, featuring JLPT pathways, AI-powered writing correction, and conversation practice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
